@@ -1,0 +1,39 @@
+{
+  "name": "luan-van-tieng-viet",
+  "version": "1.3.0",
+  "description": "Vietnamese academic thesis, master's thesis, applied master's project, graduation thesis, and defense support skill.",
+  "language": "vi-VN",
+  "author": "dungquoc1711",
+  "license": "MIT",
+  "entrypoint": "SKILL.md",
+  "categories": [
+    "academic-writing",
+    "thesis",
+    "vietnamese",
+    "research-methods",
+    "defense"
+  ],
+  "recommended_for": [
+    "luan van thac si",
+    "de an thac si",
+    "khoa luan tot nghiep",
+    "phan bien luan van",
+    "viet chuong luan van"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "STYLE_GUIDE.md",
+    "STRUCTURE_TEMPLATE.md",
+    "CITATION_GUIDE.md",
+    "REVIEWER_CHECKLIST.md",
+    "ANTI_PATTERNS.md",
+    "ETHICS_AND_INTEGRITY.md",
+    "DEFENSE_GUIDE.md",
+    "PROMPT_LIBRARY.md",
+    "CHAPTER_TEMPLATES/",
+    "METHOD_GUIDES/",
+    "templates/",
+    "scripts/check_skill.py"
+  ]
+}
